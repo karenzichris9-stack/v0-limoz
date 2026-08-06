@@ -73,23 +73,6 @@ export function Fleet() {
         </AnimatedSection>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-7xl mx-auto">
-          {/* Video Showcase */}
-          <div className="flex flex-col rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 h-full">
-            <video
-              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/download-EcUJPjGxQsl3NcOqyAoOWjMRcl0r6u.mp4"
-              controls
-              autoPlay
-              muted
-              loop
-              className="w-full aspect-video bg-black"
-              style={{ objectFit: "cover" }}
-            />
-            <div className="bg-gradient-to-br from-[#f39c12] to-[#e67e22] p-4 md:p-6 flex-grow flex flex-col justify-center">
-              <h3 className="text-lg md:text-xl font-bold text-white mb-2">Premium Fleet Tour</h3>
-              <p className="text-white/90 text-sm md:text-base">Discover our collection of luxury vehicles</p>
-            </div>
-          </div>
-
           {vehicles.map((vehicle, index) => (
             <AnimatedSection key={index} animation="fade-up" delay={index * 0.1}>
               <Dialog>

@@ -1,5 +1,6 @@
 import { Hero } from "@/components/hero"
 import { TrustIndicators } from "@/components/trust-indicators"
+import { FullWidthVideo } from "@/components/full-width-video"
 import { About } from "@/components/about"
 import { Fleet } from "@/components/fleet"
 import { VIPConcierge } from "@/components/vip-concierge"
@@ -17,6 +18,7 @@ export default function Home() {
     <div className="min-h-screen">
       <Hero />
       <TrustIndicators />
+      <FullWidthVideo />
       <About />
       <Fleet />
       <VIPConcierge />
