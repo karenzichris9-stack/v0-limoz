@@ -1,5 +1,4 @@
 import { Hero } from "@/components/hero"
-import { VideoShowcase } from "@/components/video-showcase"
 import { TrustIndicators } from "@/components/trust-indicators"
 import { About } from "@/components/about"
 import { Fleet } from "@/components/fleet"
@@ -17,7 +16,6 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       <Hero />
-      <VideoShowcase />
       <TrustIndicators />
       <About />
       <Fleet />
